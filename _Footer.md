@@ -1,0 +1,1 @@
+Generated from the canonical documentation in [napolitano/eurorack-organic-modulation-firmware](https://github.com/napolitano/eurorack-organic-modulation-firmware). Direct edits to managed pages are overwritten by automation.

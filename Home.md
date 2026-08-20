@@ -33,6 +33,7 @@ This wiki is the long-form navigation layer for users and developers. The root R
 
 - [Original firmware analysis](Original-Firmware-Analysis)
 - [Release process](Release-Process)
+- [Issue triage agent](Issue-Triage-Agent)
 - [Compatibility plan](Compatibility-Plan)
 - [Contributing](Contributing)
 

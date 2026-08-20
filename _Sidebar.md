@@ -18,6 +18,7 @@
 - [Source code](Source-Code-Reference)
 - [Code documentation](Code-Documentation)
 - [Release process](Release-Process)
+- [Issue triage agent](Issue-Triage-Agent)
 - [Contributing](Contributing)
 
 ## Analysis

@@ -263,7 +263,7 @@ The portable core never calls Arduino GPIO/SPI/timing APIs directly. Hardware de
 
 Production C++ uses complete provenance/licence headers and Doxygen contracts. See the [source-code reference](Source-Code-Reference) and [code documentation conventions](Code-Documentation). The GitHub Wiki is a generated mirror of canonical repository documentation; its publication contract is documented under [docs/wiki](https://github.com/napolitano/eurorack-organic-modulation-firmware/blob/main/docs/wiki/README.md).
 
-New GitHub issues receive a single documentation-aware first-pass review from the clearly identified **Free Modular Drift Triage-Agent**. It never closes issues: strong documented-feature matches point to concrete user documentation, ambiguous reports get targeted first-aid references, and likely defects are prepared and assigned for maintainer review. The policy, evidence gates and security boundary are documented in the [issue triage agent reference](Issue-Triage-Agent).
+New GitHub issues receive a single documentation-aware first-pass review from the clearly identified **Free Modular Drift Triage-Agent**, implemented as a GitHub Agentic Workflow using GitHub Copilot. It never closes issues: strong documented-feature matches point to concrete user documentation, ambiguous reports get targeted first-aid references, and likely defects are prepared and assigned for maintainer review. The policy, evidence gates, Copilot setup and security boundary are documented in the [issue triage agent reference](Issue-Triage-Agent).
 
 ## Build from source
 
